@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The dash camera: Sonix 0c45:6366 (decimal below) -->
+    <usb-device vendor-id="3141" product-id="25446" />
+</resources>

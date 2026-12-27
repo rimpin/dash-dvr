@@ -1,0 +1,33 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.tacoma.trailcam'
+    compileSdk 34
+    buildToolsVersion '34.0.0'
+
+    defaultConfig {
+        applicationId 'com.tacoma.trailcam'
+        minSdk 26
+        // Sideloaded onto one head unit. 27 keeps plain file storage and USB camera
+        // access without the newer permission gates.
+        targetSdk 27
+        versionCode 1
+        versionName '0.1'
+        ndk { abiFilters 'arm64-v8a', 'armeabi-v7a' }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    lint { checkReleaseBuilds false }
+}
+
+dependencies {
+    // Keeps the transitive Kotlin libraries on one version.
+    implementation platform('org.jetbrains.kotlin:kotlin-bom:1.8.22')
+    implementation 'com.herohan:UVCAndroid:1.0.13'
+}
