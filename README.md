@@ -11,6 +11,18 @@ A loop-recording dash cam app for an Android head unit, using a USB camera. Writ
 
 Clips contain your GPS position. Keep that in mind before sharing one.
 
+## Install
+
+1. Check that your camera is the one listed under [Camera](#camera). The ready-made APK only works
+   with that one.
+2. Download the APK from the [latest release](https://github.com/rimpin/dash-dvr/releases/latest).
+3. Copy it to the head unit (USB drive or browser download), tap it and allow the install.
+4. Open Dash DVR and allow camera, storage and USB access.
+5. For the GPS stamp, turn on location yourself: Settings > Apps > Dash DVR > Permissions > Location >
+   Allow all the time. The app does not ask for it. Without it, the video says `NO GPS FIX`.
+
+On the head unit's own memory it keeps up to 30 GB of clips and leaves 4 GB free.
+
 ## Camera
 
 Only one camera is recognized: USB ID `0c45:6366` (Sonix). For another one, change the IDs in
